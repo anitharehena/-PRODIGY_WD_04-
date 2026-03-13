@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+#navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+transition:0.4s;
+z-index:1000;
+}
+
+.logo{
+color:#00ffff;
+}
+
+#navbar ul{
+display:flex;
+list-style:none;
+}
+
+#navbar ul li{
+margin-left:25px;
+}
+
+#navbar ul li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+transition:0.3s;
+}
+
+#navbar ul li a:hover{
+color:#00ffff;
+}
+
+.scrolled{
+background:#000;
+box-shadow:0 0 10px cyan;
+}
+
+section{
+padding:100px 50px;
+text-align:center;
+}
+
+#home{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+}
+
+.home-content h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 25px;
+background:cyan;
+color:black;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+}
+
+.section-title{
+font-size:34px;
+margin-bottom:40px;
+}
+
+.about-container{
+max-width:1000px;
+margin:auto;
+display:flex;
+gap:60px;
+flex-wrap:wrap;
+align-items:flex-start;
+}
+
+.about-left{
+flex:1;
+text-align:left;
+font-size:18px;
+line-height:1.7;
+}
+
+.about-right{
+flex:1;
+text-align:left;
+}
+
+.about-right h3{
+margin-bottom:20px;
+border-bottom:2px solid cyan;
+display:inline-block;
+padding-bottom:5px;
+}
+
+.education-list{
+list-style:none;
+}
+
+.education-list li{
+margin-bottom:20px;
+padding-left:15px;
+border-left:3px solid cyan;
+line-height:1.6;
+}
+
+.skills-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.skill{
+padding:15px 25px;
+background:#111;
+border-radius:20px;
+box-shadow:0 0 10px cyan;
+}
+
+.projects-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.project-card{
+background:#111;
+padding:25px;
+width:250px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 15px cyan;
+}
+
+#contact{
+background:#111;
+}
+
+a{
+color:cyan;
+}
